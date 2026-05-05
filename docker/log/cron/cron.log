@@ -469,3 +469,120 @@ Stack trace:
 #4 /var/www/scripts/email.php(15): App\Services\EmailService->sendQueuedEmails()
 #5 {main}
   thrown in /var/www/app/DB.php on line 37
+Could not open input file: /var/www/scripts/email.php
+ReflectionClass {#12
+  +name: "App\Services\EmailService"
+  implements: []
+  constants: []
+  properties: array:2 [
+    "emailModel" => ReflectionProperty {#32
+      +name: "emailModel"
+      +class: "App\Services\EmailService"
+      modifiers: "protected"
+    }
+    "mailer" => ReflectionProperty {#34
+      +name: "mailer"
+      +class: "App\Services\EmailService"
+      modifiers: "protected"
+    }
+  ]
+  methods: array:2 [
+    "__construct" => ReflectionMethod {#25
+      +name: "__construct"
+      +class: "App\Services\EmailService"
+      parameters: {
+        $emailModel: ReflectionParameter {#28
+          +name: "emailModel"
+          position: 0
+          typeHint: "App\Models\Email"
+        }
+        $mailer: ReflectionParameter {#23
+          +name: "mailer"
+          position: 1
+          typeHint: "Symfony\Component\Mailer\MailerInterface"
+        }
+      }
+      modifiers: "public"
+    }
+    "sendQueuedEmails" => ReflectionMethod {#16
+      +name: "sendQueuedEmails"
+      +class: "App\Services\EmailService"
+      returnType: "void"
+      modifiers: "public"
+    }
+  ]
+  extra: {
+    file: "/var/www/app/Services/EmailService.php"
+    line: "11 to 36"
+    isUserDefined: true
+  }
+}
+ReflectionClass {#12
+  +name: "App\Services\EmailService"
+  implements: []
+  constants: []
+  properties: array:2 [
+    "emailModel" => ReflectionProperty {#32
+      +name: "emailModel"
+      +class: "App\Services\EmailService"
+      modifiers: "protected"
+    }
+    "mailer" => ReflectionProperty {#34
+      +name: "mailer"
+      +class: "App\Services\EmailService"
+      modifiers: "protected"
+    }
+  ]
+  methods: array:2 [
+    "__construct" => ReflectionMethod {#25
+      +name: "__construct"
+      +class: "App\Services\EmailService"
+      parameters: {
+        $emailModel: ReflectionParameter {#28
+          +name: "emailModel"
+          position: 0
+          typeHint: "App\Models\Email"
+        }
+        $mailer: ReflectionParameter {#23
+          +name: "mailer"
+          position: 1
+          typeHint: "Symfony\Component\Mailer\MailerInterface"
+        }
+      }
+      modifiers: "public"
+    }
+    "sendQueuedEmails" => ReflectionMethod {#16
+      +name: "sendQueuedEmails"
+      +class: "App\Services\EmailService"
+      returnType: "void"
+      modifiers: "public"
+    }
+  ]
+  extra: {
+    file: "/var/www/app/Services/EmailService.php"
+    line: "11 to 36"
+    isUserDefined: true
+  }
+}
+ReflectionMethod {#11
+  +name: "__construct"
+  +class: "App\Services\EmailService"
+  parameters: {
+    $emailModel: ReflectionParameter {#18
+      +name: "emailModel"
+      position: 0
+      typeHint: "App\Models\Email"
+    }
+    $mailer: ReflectionParameter {#31
+      +name: "mailer"
+      position: 1
+      typeHint: "Symfony\Component\Mailer\MailerInterface"
+    }
+  }
+  extra: {
+    file: "/var/www/app/Services/EmailService.php"
+    line: "13 to 15"
+    isUserDefined: true
+  }
+  modifiers: "public"
+}
